@@ -1,0 +1,2 @@
+# Preserve original research CSV bytes, including csv.writer CRLF record endings.
+results/RTX3090_native_clean/*.csv -text whitespace=cr-at-eol

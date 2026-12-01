@@ -1,0 +1,11 @@
+{
+  "path": "<PROJECT_ROOT>/exports/faiss_native_clean_20261201T005039Z.tar",
+  "bytes": 29002629120,
+  "expected_sha256": "57864a014e262c3828fc4bddd7ffd92277bc41672482a8962992f5cea2927a07",
+  "sha256": "57864a014e262c3828fc4bddd7ffd92277bc41672482a8962992f5cea2927a07",
+  "file_count": 1884,
+  "duplicate_members": [],
+  "payload_mismatches": [],
+  "missing_members": [],
+  "all_regular_payloads_read_and_hashed": true
+}

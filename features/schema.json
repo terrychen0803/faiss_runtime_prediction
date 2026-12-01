@@ -1,0 +1,17 @@
+{
+  "x_hw_": "only raw observed process/host telemetry and PMU samples within prefix; counter scopes required",
+  "x_device_": "static CPU/cache/RAM/NUMA/SIMD descriptors",
+  "x_resource_": "externally assigned resources; separate resource-aware analysis only",
+  "m_work_": "user supplied total query count; separate workload-aware analysis only",
+  "m_internal_": "N, d, M, efSearch, nprobe, batch size, index ID; never hardware-only",
+  "oracle_": "query progress, search phase truth and application signals; audit/oracle analysis only",
+  "y_": "ground truth labels from complete unprofiled searches",
+  "audit_": "identity, boundaries, provenance, correctness, recall and coverage",
+  "mask_": "true means missing; unsupported values remain null",
+  "hardware_only_allowlist": [
+    "x_hw_",
+    "x_device_"
+  ],
+  "no_future_trace": true,
+  "prefix_policy": "full intervals only, conservatively bounded by monotonic epoch calibration; unavailable prefixes retain their actual short duration without padding"
+}

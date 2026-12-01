@@ -1,0 +1,157 @@
+{
+  "created": {
+    "monotonic_ns": 2097424534013044,
+    "realtime_ns": 1796083448280074026
+  },
+  "scope": "system-wide CPU; socket-wide uncore",
+  "interval_ms": 100,
+  "core_events": [
+    "cycles",
+    "instructions",
+    "cache-references",
+    "cache-misses",
+    "branches",
+    "branch-misses"
+  ],
+  "extended": {
+    "uncore_imc/data_reads/": {
+      "supported": true,
+      "scope": "socket-wide",
+      "unit": "MiB",
+      "missing": false,
+      "sysfs": {
+        "": "event=0x01",
+        ".scale": "6.103515625e-5",
+        ".unit": "MiB"
+      }
+    },
+    "uncore_imc/data_writes/": {
+      "supported": true,
+      "scope": "socket-wide",
+      "unit": "MiB",
+      "missing": false,
+      "sysfs": {
+        "": "event=0x02",
+        ".scale": "6.103515625e-5",
+        ".unit": "MiB"
+      }
+    },
+    "imc_scope": "socket-wide, one PMU instance; perf applies sysfs scale already; MiB values must NOT be multiplied by 64",
+    "mem_load_retired.l1_miss": {
+      "supported": true,
+      "scope": "system-wide",
+      "unit": "count",
+      "missing": false,
+      "sysfs": null
+    },
+    "mem_load_retired.l2_miss": {
+      "supported": true,
+      "scope": "system-wide",
+      "unit": "count",
+      "missing": false,
+      "sysfs": null
+    },
+    "mem_load_retired.l3_miss": {
+      "supported": true,
+      "scope": "system-wide",
+      "unit": "count",
+      "missing": false,
+      "sysfs": null
+    },
+    "mem_inst_retired.all_loads": {
+      "supported": true,
+      "scope": "system-wide",
+      "unit": "count",
+      "missing": false,
+      "sysfs": null
+    },
+    "offcore_requests_outstanding.cycles_with_data_rd": {
+      "supported": true,
+      "scope": "system-wide",
+      "unit": "count",
+      "missing": false,
+      "sysfs": null
+    },
+    "cycle_activity.stalls_mem_any": {
+      "supported": true,
+      "scope": "system-wide",
+      "unit": "count",
+      "missing": false,
+      "sysfs": null
+    }
+  },
+  "selected_backend": "perf_stat_interval",
+  "warnings": [],
+  "nsys_discovered_ids": {
+    "cycles": "1",
+    "instructions": "2",
+    "cache-misses": "3",
+    "cache-references": "4",
+    "branch-misses": "5",
+    "branches": "6"
+  },
+  "nsys_probe": {
+    "error": "Nsight command failed; see profiler.log",
+    "report_directory": "logs/pmu/probe_1796083448280010058/nsys_probe_1796083448405438605"
+  },
+  "nsys_usable": false,
+  "perf_core_probe": {
+    "command": [
+      "sudo",
+      "-n",
+      "perf",
+      "stat",
+      "-a",
+      "-I",
+      "100",
+      "-x",
+      ";",
+      "--no-big-num",
+      "--no-scale",
+      "-o",
+      "<PROJECT_ROOT>/logs/pmu/probe_1796083448280010058/perf_core.csv",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,branches,branch-misses",
+      "--interval-count",
+      "12"
+    ],
+    "exit_code": 0
+  },
+  "perf_core_coverage": {
+    "cycles": {
+      "valid_samples": 12,
+      "min_running_ratio": 1.0
+    },
+    "instructions": {
+      "valid_samples": 12,
+      "min_running_ratio": 1.0
+    },
+    "cache-references": {
+      "valid_samples": 12,
+      "min_running_ratio": 1.0
+    },
+    "cache-misses": {
+      "valid_samples": 12,
+      "min_running_ratio": 1.0
+    },
+    "branches": {
+      "valid_samples": 12,
+      "min_running_ratio": 1.0
+    },
+    "branch-misses": {
+      "valid_samples": 12,
+      "min_running_ratio": 1.0
+    }
+  },
+  "selected_events": [
+    "cycles",
+    "instructions",
+    "cache-references",
+    "cache-misses",
+    "branches",
+    "branch-misses",
+    "uncore_imc/data_reads/",
+    "uncore_imc/data_writes/"
+  ],
+  "fallback_reason": "Nsight start/stop probe did not produce a valid six-core-counter time series with a verified capture clock; see retained raw report and profiler.log"
+}

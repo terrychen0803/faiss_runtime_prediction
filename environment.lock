@@ -1,0 +1,5 @@
+faiss-cpu==1.13.2
+numpy==2.2.6
+packaging==26.4
+psutil==7.2.1
+threadpoolctl==3.6.0

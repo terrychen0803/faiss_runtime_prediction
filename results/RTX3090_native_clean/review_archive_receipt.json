@@ -1,0 +1,9 @@
+{
+  "path": "<PROJECT_ROOT>/exports/faiss_research_review_20261201_final_acceptance.tar.gz",
+  "bytes": 1314895,
+  "MiB": 1.253981590270996,
+  "sha256": "a130210b7ff8d9917d94082db3b0801964e81b91ab215f46cdb8977ac999cc59",
+  "regular_files": 995,
+  "readback_and_member_checksums_verified": true,
+  "sha256_sidecar": "<PROJECT_ROOT>/exports/faiss_research_review_20261201_final_acceptance.tar.gz.sha256"
+}

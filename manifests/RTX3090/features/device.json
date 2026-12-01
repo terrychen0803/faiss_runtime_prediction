@@ -1,0 +1,12 @@
+{
+  "x_device_cpu_model": "Intel Core i9-11900",
+  "x_device_physical_cores": 8,
+  "x_device_logical_cpus": 16,
+  "x_device_l1d_bytes_per_core": 49152,
+  "x_device_l2_bytes_per_core": 524288,
+  "x_device_shared_l3_bytes": 16777216,
+  "x_device_numa_nodes": 1,
+  "x_device_ram_bytes": 67279974400,
+  "x_device_faiss_compile_options": "OPTIMIZE AVX512 ",
+  "audit_source": "logs/preflight_environment.txt and live package introspection"
+}

@@ -1,0 +1,1171 @@
+{
+  "protocol_version": "pre6g-faiss-native-clean-v1",
+  "timestamp": {
+    "monotonic_ns": 2100215816070822,
+    "realtime_ns": 1796086239562132007
+  },
+  "status": "complete",
+  "planned": {
+    "configurations": 32,
+    "ground_truth": 96,
+    "dry_run": 32,
+    "total_cells": 128,
+    "index_assets": 11
+  },
+  "completed": {
+    "configurations": 32,
+    "ground_truth": 96,
+    "dry_run": 32,
+    "total_cells": 128,
+    "index_assets": 11
+  },
+  "completed_configurations": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F28",
+    "F29",
+    "F30",
+    "F31",
+    "F32"
+  ],
+  "incomplete_configurations": [],
+  "failed_configurations": [],
+  "failed_attempts": [],
+  "configurations": {
+    "F01": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        5.924833204131573,
+        5.882018032949418,
+        5.8912873428780586
+      ],
+      "gt_qps": [
+        8439.056134969913,
+        8500.483969942628,
+        8487.109368454876
+      ],
+      "gt_cv": 0.0038182797046073884,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 55,
+        "instructions": 55,
+        "cache-references": 55,
+        "cache-misses": 55,
+        "branches": 55,
+        "branch-misses": 55
+      },
+      "paths": [
+        "runs/F01/dry_01/attempt_1796083455479609847",
+        "runs/F01/gt_01/attempt_1796082295909820267",
+        "runs/F01/gt_02/attempt_1796082303712841042",
+        "runs/F01/gt_03/attempt_1796082311431084480"
+      ]
+    },
+    "F02": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        3.9342357111163437,
+        3.948404887225479,
+        3.9434836539439857
+      ],
+      "gt_qps": [
+        12708.94874415454,
+        12663.341634939245,
+        12679.144732854067
+      ],
+      "gt_cv": 0.0018249037478374887,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 37,
+        "instructions": 37,
+        "cache-references": 37,
+        "cache-misses": 37,
+        "branches": 37,
+        "branch-misses": 37
+      },
+      "paths": [
+        "runs/F02/dry_01/attempt_1796083501596905326",
+        "runs/F02/gt_01/attempt_1796083484264166904",
+        "runs/F02/gt_02/attempt_1796083490055787051",
+        "runs/F02/gt_03/attempt_1796083495826831250"
+      ]
+    },
+    "F03": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        8.357854571659118,
+        8.33996635908261,
+        8.332098150160164
+      ],
+      "gt_qps": [
+        5982.39650753752,
+        5995.228019780641,
+        6000.889463722757
+      ],
+      "gt_cv": 0.0015819931710727953,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 79,
+        "instructions": 79,
+        "cache-references": 79,
+        "cache-misses": 79,
+        "branches": 79,
+        "branch-misses": 79
+      },
+      "paths": [
+        "runs/F03/dry_01/attempt_1796083560794656706",
+        "runs/F03/gt_01/attempt_1796083530097964864",
+        "runs/F03/gt_02/attempt_1796083540328428229",
+        "runs/F03/gt_03/attempt_1796083550573514683"
+      ]
+    },
+    "F04": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        10.938433511182666,
+        10.974685210734606,
+        10.941372119821608
+      ],
+      "gt_qps": [
+        4571.038435154687,
+        4555.939331279752,
+        4569.810756131674
+      ],
+      "gt_cv": 0.0018385893366566085,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 104,
+        "instructions": 104,
+        "cache-references": 104,
+        "cache-misses": 104,
+        "branches": 104,
+        "branch-misses": 104
+      },
+      "paths": [
+        "runs/F04/dry_01/attempt_1796083628234636296",
+        "runs/F04/gt_01/attempt_1796083589656753555",
+        "runs/F04/gt_02/attempt_1796083602513184879",
+        "runs/F04/gt_03/attempt_1796083615370830801"
+      ]
+    },
+    "F05": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        5.870296459179372,
+        5.870338255073875,
+        5.876840653829277
+      ],
+      "gt_qps": [
+        8517.45739720097,
+        8517.396754230269,
+        8507.972726369673
+      ],
+      "gt_cv": 0.0006413436103329303,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 55,
+        "instructions": 55,
+        "cache-references": 55,
+        "cache-misses": 55,
+        "branches": 55,
+        "branch-misses": 55
+      },
+      "paths": [
+        "runs/F05/dry_01/attempt_1796083680334909136",
+        "runs/F05/gt_01/attempt_1796083657147361380",
+        "runs/F05/gt_02/attempt_1796083664876915442",
+        "runs/F05/gt_03/attempt_1796083672607143141"
+      ]
+    },
+    "F06": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        5.937546416185796,
+        5.936977861914784,
+        5.930474800057709
+      ],
+      "gt_qps": [
+        8420.986800827295,
+        8421.793236041154,
+        8431.02815300951
+      ],
+      "gt_cv": 0.0006620000005875357,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 56,
+        "instructions": 56,
+        "cache-references": 56,
+        "cache-misses": 56,
+        "branches": 56,
+        "branch-misses": 56
+      },
+      "paths": [
+        "runs/F06/dry_01/attempt_1796083732425512835",
+        "runs/F06/gt_01/attempt_1796083708909015631",
+        "runs/F06/gt_02/attempt_1796083716751211631",
+        "runs/F06/gt_03/attempt_1796083724590033329"
+      ]
+    },
+    "F07": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        15.058068424928933,
+        15.011532288976014,
+        15.074567522853613
+      ],
+      "gt_qps": [
+        3320.479000960309,
+        3330.772571213026,
+        3316.844740268543
+      ],
+      "gt_cv": 0.0021722815078824838,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 149,
+        "instructions": 149,
+        "cache-references": 149,
+        "cache-misses": 149,
+        "branches": 149,
+        "branch-misses": 149
+      },
+      "paths": [
+        "runs/F07/dry_01/attempt_1796083812017754933",
+        "runs/F07/gt_01/attempt_1796083761121461543",
+        "runs/F07/gt_02/attempt_1796083778097555907",
+        "runs/F07/gt_03/attempt_1796083795024590183"
+      ]
+    },
+    "F08": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        6.319077596068382,
+        6.323666149750352,
+        6.289641818962991
+      ],
+      "gt_qps": [
+        7912.547241247537,
+        7906.805769936783,
+        7949.578281111687
+      ],
+      "gt_cv": 0.002925536456602389,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 60,
+        "instructions": 60,
+        "cache-references": 60,
+        "cache-misses": 60,
+        "branches": 60,
+        "branch-misses": 60
+      },
+      "paths": [
+        "runs/F08/dry_01/attempt_1796083865171003952",
+        "runs/F08/gt_01/attempt_1796083840562460995",
+        "runs/F08/gt_02/attempt_1796083848761866285",
+        "runs/F08/gt_03/attempt_1796083856969225886"
+      ]
+    },
+    "F09": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        5.720771534834057,
+        5.742888008244336,
+        5.736919481772929
+      ],
+      "gt_qps": [
+        8740.079846843657,
+        8706.420868423926,
+        8715.478778961016
+      ],
+      "gt_cv": 0.001995632666072967,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 54,
+        "instructions": 54,
+        "cache-references": 54,
+        "cache-misses": 54,
+        "branches": 54,
+        "branch-misses": 54
+      },
+      "paths": [
+        "runs/F09/dry_01/attempt_1796083916640217210",
+        "runs/F09/gt_01/attempt_1796083893859204771",
+        "runs/F09/gt_02/attempt_1796083901447338976",
+        "runs/F09/gt_03/attempt_1796083909045614897"
+      ]
+    },
+    "F10": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        13.385434543248266,
+        13.359673242084682,
+        13.341090095695108
+      ],
+      "gt_qps": [
+        3735.403571580009,
+        3742.6065064595737,
+        3747.8196790031393
+      ],
+      "gt_cv": 0.0016665717906838924,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 131,
+        "instructions": 131,
+        "cache-references": 131,
+        "cache-misses": 131,
+        "branches": 131,
+        "branch-misses": 131
+      },
+      "paths": [
+        "runs/F10/dry_01/attempt_1796083991169392499",
+        "runs/F10/gt_01/attempt_1796083945208335992",
+        "runs/F10/gt_02/attempt_1796083960567558810",
+        "runs/F10/gt_03/attempt_1796083975885601191"
+      ]
+    },
+    "F11": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        8.651245578657836,
+        8.64435900375247,
+        8.635763870086521
+      ],
+      "gt_qps": [
+        5779.514584968822,
+        5784.118866221922,
+        5789.8757715221145
+      ],
+      "gt_cv": 0.0008973554256360356,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 83,
+        "instructions": 83,
+        "cache-references": 83,
+        "cache-misses": 83,
+        "branches": 83,
+        "branch-misses": 83
+      },
+      "paths": [
+        "runs/F11/dry_01/attempt_1796084051398707035",
+        "runs/F11/gt_01/attempt_1796084019808058882",
+        "runs/F11/gt_02/attempt_1796084030356540160",
+        "runs/F11/gt_03/attempt_1796084040884159512"
+      ]
+    },
+    "F12": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        5.53547947620973,
+        5.5328778442926705,
+        5.539097162894905
+      ],
+      "gt_qps": [
+        9032.641203872035,
+        9036.888470540967,
+        9026.741819034718
+      ],
+      "gt_cv": 0.0005642276141705508,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 50,
+        "instructions": 50,
+        "cache-references": 50,
+        "cache-misses": 50,
+        "branches": 50,
+        "branch-misses": 50
+      },
+      "paths": [
+        "runs/F12/dry_01/attempt_1796084102165974063",
+        "runs/F12/gt_01/attempt_1796084079985633547",
+        "runs/F12/gt_02/attempt_1796084087368162668",
+        "runs/F12/gt_03/attempt_1796084094768274394"
+      ]
+    },
+    "F13": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        1.1766888978891075,
+        1.1904190592467785,
+        1.1851160852238536
+      ],
+      "gt_qps": [
+        8498.423005383374,
+        8400.403137301384,
+        8437.99196102475
+      ],
+      "gt_cv": 0.005847662019159858,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 10,
+        "instructions": 10,
+        "cache-references": 10,
+        "cache-misses": 10,
+        "branches": 10,
+        "branch-misses": 10
+      },
+      "paths": [
+        "runs/F13/dry_01/attempt_1796084140073511713",
+        "runs/F13/gt_01/attempt_1796084130981158258",
+        "runs/F13/gt_02/attempt_1796084134014784271",
+        "runs/F13/gt_03/attempt_1796084137050999464"
+      ]
+    },
+    "F14": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        11.795056365896016,
+        11.79510528082028,
+        11.789172188844532
+      ],
+      "gt_qps": [
+        8478.128200314324,
+        8478.093041069116,
+        8482.359778799795
+      ],
+      "gt_cv": 0.0002892739090108227,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 112,
+        "instructions": 112,
+        "cache-references": 112,
+        "cache-misses": 112,
+        "branches": 112,
+        "branch-misses": 112
+      },
+      "paths": [
+        "runs/F14/dry_01/attempt_1796084209647838613",
+        "runs/F14/gt_01/attempt_1796084168612411169",
+        "runs/F14/gt_02/attempt_1796084182311031630",
+        "runs/F14/gt_03/attempt_1796084195961857059"
+      ]
+    },
+    "F15": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        1.4903848329558969,
+        1.4895398090593517,
+        1.4904150338843465
+      ],
+      "gt_qps": [
+        33548.382199270265,
+        33567.41437583674,
+        33547.702393801745
+      ],
+      "gt_cv": 0.000333412628090823,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 13,
+        "instructions": 13,
+        "cache-references": 13,
+        "cache-misses": 13,
+        "branches": 13,
+        "branch-misses": 13
+      },
+      "paths": [
+        "runs/F15/dry_01/attempt_1796084379688508466",
+        "runs/F15/gt_01/attempt_1796084371336192798",
+        "runs/F15/gt_02/attempt_1796084374160053296",
+        "runs/F15/gt_03/attempt_1796084376921549987"
+      ]
+    },
+    "F16": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        4.200855653733015,
+        4.186968096997589,
+        4.19133590022102
+      ],
+      "gt_qps": [
+        11902.337076392614,
+        11941.815376108128,
+        11929.370775881593
+      ],
+      "gt_cv": 0.0016935781511577216,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 39,
+        "instructions": 39,
+        "cache-references": 39,
+        "cache-misses": 39,
+        "branches": 39,
+        "branch-misses": 39
+      },
+      "paths": [
+        "runs/F16/dry_01/attempt_1796084458014237039",
+        "runs/F16/gt_01/attempt_1796084440637347475",
+        "runs/F16/gt_02/attempt_1796084446451921369",
+        "runs/F16/gt_03/attempt_1796084452243365297"
+      ]
+    },
+    "F17": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        7.526293036993593,
+        7.528248175047338,
+        7.527679156046361
+      ],
+      "gt_qps": [
+        6643.376726661801,
+        6641.651395835605,
+        6642.153439794142
+      ],
+      "gt_cv": 0.00013359496444878164,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 72,
+        "instructions": 72,
+        "cache-references": 72,
+        "cache-misses": 72,
+        "branches": 72,
+        "branch-misses": 72
+      },
+      "paths": [
+        "runs/F17/dry_01/attempt_1796085293401301910",
+        "runs/F17/gt_01/attempt_1796085262837032416",
+        "runs/F17/gt_02/attempt_1796085273074998075",
+        "runs/F17/gt_03/attempt_1796085283165929048"
+      ]
+    },
+    "F18": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        9.540060735307634,
+        9.532590640708804,
+        9.536889261566103
+      ],
+      "gt_qps": [
+        5241.056780168148,
+        5245.163868306235,
+        5242.7996832784065
+      ],
+      "gt_cv": 0.0003931408721672255,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 90,
+        "instructions": 90,
+        "cache-references": 90,
+        "cache-misses": 90,
+        "branches": 90,
+        "branch-misses": 90
+      },
+      "paths": [
+        "runs/F18/dry_01/attempt_1796085653622964084",
+        "runs/F18/gt_01/attempt_1796085617389918643",
+        "runs/F18/gt_02/attempt_1796085629508686531",
+        "runs/F18/gt_03/attempt_1796085641572705569"
+      ]
+    },
+    "F19": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        10.531588688958436,
+        10.496710462030023,
+        10.511768897995353
+      ],
+      "gt_qps": [
+        4747.621795410712,
+        4763.397083387798,
+        4756.573368877549
+      ],
+      "gt_cv": 0.0016639021276931164,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 101,
+        "instructions": 101,
+        "cache-references": 101,
+        "cache-misses": 101,
+        "branches": 101,
+        "branch-misses": 101
+      },
+      "paths": [
+        "runs/F19/dry_01/attempt_1796086084630904842",
+        "runs/F19/gt_01/attempt_1796086047113166496",
+        "runs/F19/gt_02/attempt_1796086059675427974",
+        "runs/F19/gt_03/attempt_1796086072146322548"
+      ]
+    },
+    "F20": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        4.240871257148683,
+        4.2209012298844755,
+        4.226267285645008
+      ],
+      "gt_qps": [
+        11790.030153760696,
+        11845.811421976457,
+        11830.77089559163
+      ],
+      "gt_cv": 0.0024436383120117608,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 39,
+        "instructions": 39,
+        "cache-references": 39,
+        "cache-misses": 39,
+        "branches": 39,
+        "branch-misses": 39
+      },
+      "paths": [
+        "runs/F20/dry_01/attempt_1796084340762801673",
+        "runs/F20/gt_01/attempt_1796084322427569394",
+        "runs/F20/gt_02/attempt_1796084328648761467",
+        "runs/F20/gt_03/attempt_1796084334695040442"
+      ]
+    },
+    "F21": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        0.46350020868703723,
+        0.46375039825215936,
+        0.46535736694931984
+      ],
+      "gt_qps": [
+        21574.963317335118,
+        21563.323800236623,
+        21488.86148629309
+      ],
+      "gt_cv": 0.002171037200363593,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 3,
+        "instructions": 3,
+        "cache-references": 3,
+        "cache-misses": 3,
+        "branches": 3,
+        "branch-misses": 3
+      },
+      "paths": [
+        "runs/F21/dry_01/attempt_1796086175503505552",
+        "runs/F21/gt_01/attempt_1796086169578182363",
+        "runs/F21/gt_02/attempt_1796086171560211532",
+        "runs/F21/gt_03/attempt_1796086173512149069"
+      ]
+    },
+    "F22": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        2.5266834339126945,
+        2.5142358751036227,
+        2.522627773694694
+      ],
+      "gt_qps": [
+        3957.7573770349636,
+        3977.351567934276,
+        3964.1203130629883
+      ],
+      "gt_cv": 0.002518029948225722,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 24,
+        "instructions": 24,
+        "cache-references": 24,
+        "cache-misses": 24,
+        "branches": 24,
+        "branch-misses": 24
+      },
+      "paths": [
+        "runs/F22/dry_01/attempt_1796086214233505377",
+        "runs/F22/gt_01/attempt_1796086201649157798",
+        "runs/F22/gt_02/attempt_1796086205861838371",
+        "runs/F22/gt_03/attempt_1796086210043772113"
+      ]
+    },
+    "F23": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        25.91915607592091,
+        25.944077343679965,
+        25.955306900665164
+      ],
+      "gt_qps": [
+        1929.0751540498795,
+        1927.2221300319286,
+        1926.3883178633744
+      ],
+      "gt_cv": 0.0007132939625777313,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 196,
+        "instructions": 196,
+        "cache-references": 196,
+        "cache-misses": 196,
+        "branches": 196,
+        "branch-misses": 196
+      },
+      "paths": [
+        "runs/F23/dry_01/attempt_1796085409923256812",
+        "runs/F23/gt_01/attempt_1796085323801427256",
+        "runs/F23/gt_02/attempt_1796085352497571236",
+        "runs/F23/gt_03/attempt_1796085381212494964"
+      ]
+    },
+    "F24": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        12.701436532661319,
+        12.680195558816195,
+        12.700936538167298
+      ],
+      "gt_qps": [
+        3936.5625983664663,
+        3943.156851807097,
+        3936.7175680113137
+      ],
+      "gt_cv": 0.0009549033580838176,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 116,
+        "instructions": 116,
+        "cache-references": 116,
+        "cache-misses": 116,
+        "branches": 116,
+        "branch-misses": 116
+      },
+      "paths": [
+        "runs/F24/dry_01/attempt_1796085729992651776",
+        "runs/F24/gt_01/attempt_1796085684068936938",
+        "runs/F24/gt_02/attempt_1796085699413205063",
+        "runs/F24/gt_03/attempt_1796085714747003306"
+      ]
+    },
+    "F25": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        26.963927583303303,
+        26.97701733186841,
+        26.987556506879628
+      ],
+      "gt_qps": [
+        37.086585287346026,
+        37.068590189126766,
+        37.05411417091731
+      ],
+      "gt_cv": 0.00043880891266902234,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 196,
+        "instructions": 196,
+        "cache-references": 196,
+        "cache-misses": 196,
+        "branches": 196,
+        "branch-misses": 196
+      },
+      "paths": [
+        "runs/F25/dry_01/attempt_1796084575479790101",
+        "runs/F25/gt_01/attempt_1796084485274843148",
+        "runs/F25/gt_02/attempt_1796084515348804330",
+        "runs/F25/gt_03/attempt_1796084545404729912"
+      ]
+    },
+    "F26": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        4.218363976106048,
+        4.228609922342002,
+        4.22811730671674
+      ],
+      "gt_qps": [
+        237.05872837532985,
+        236.4843337089256,
+        236.5118863687654
+      ],
+      "gt_cv": 0.00136769328273064,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 40,
+        "instructions": 40,
+        "cache-references": 40,
+        "cache-misses": 40,
+        "branches": 40,
+        "branch-misses": 40
+      },
+      "paths": [
+        "runs/F26/dry_01/attempt_1796084626008410903",
+        "runs/F26/gt_01/attempt_1796084604157799915",
+        "runs/F26/gt_02/attempt_1796084611442388357",
+        "runs/F26/gt_03/attempt_1796084618736552775"
+      ]
+    },
+    "F27": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        1.4657697789371014,
+        1.459878336172551,
+        1.4482640163041651
+      ],
+      "gt_qps": [
+        6822.353785497931,
+        6849.885878995636,
+        6904.818380780507
+      ],
+      "gt_cv": 0.006109467266012026,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 13,
+        "instructions": 13,
+        "cache-references": 13,
+        "cache-misses": 13,
+        "branches": 13,
+        "branch-misses": 13
+      },
+      "paths": [
+        "runs/F27/dry_01/attempt_1796084672901859111",
+        "runs/F27/gt_01/attempt_1796084663696456181",
+        "runs/F27/gt_02/attempt_1796084666886001783",
+        "runs/F27/gt_03/attempt_1796084669888282909"
+      ]
+    },
+    "F28": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        5.443168754223734,
+        5.388614548835903,
+        5.416998720727861
+      ],
+      "gt_qps": [
+        1837.165160870734,
+        1855.7645772159171,
+        1846.0406796360364
+      ],
+      "gt_cv": 0.0050375326992828495,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 51,
+        "instructions": 51,
+        "cache-references": 51,
+        "cache-misses": 51,
+        "branches": 51,
+        "branch-misses": 51
+      },
+      "paths": [
+        "runs/F28/dry_01/attempt_1796084721733728950",
+        "runs/F28/gt_01/attempt_1796084700067350970",
+        "runs/F28/gt_02/attempt_1796084707273415147",
+        "runs/F28/gt_03/attempt_1796084714547693828"
+      ]
+    },
+    "F29": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        9.557042466942221,
+        9.546998203266412,
+        9.548485173843801
+      ],
+      "gt_qps": [
+        1046.3488087020612,
+        1047.4496576922575,
+        1047.28654000459
+      ],
+      "gt_cv": 0.000567597372631878,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 93,
+        "instructions": 93,
+        "cache-references": 93,
+        "cache-misses": 93,
+        "branches": 93,
+        "branch-misses": 93
+      },
+      "paths": [
+        "runs/F29/dry_01/attempt_1796084783853851984",
+        "runs/F29/gt_01/attempt_1796084749288130781",
+        "runs/F29/gt_02/attempt_1796084760821313293",
+        "runs/F29/gt_03/attempt_1796084772310764302"
+      ]
+    },
+    "F30": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        1.4083736282773316,
+        1.3988113719969988,
+        1.3865648019127548
+      ],
+      "gt_qps": [
+        35501.9428055878,
+        35744.63362320111,
+        36060.34130610081
+      ],
+      "gt_cv": 0.007820145688569199,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 12,
+        "instructions": 12,
+        "cache-references": 12,
+        "cache-misses": 12,
+        "branches": 12,
+        "branch-misses": 12
+      },
+      "paths": [
+        "runs/F30/dry_01/attempt_1796084830374906753",
+        "runs/F30/gt_01/attempt_1796084822431958838",
+        "runs/F30/gt_02/attempt_1796084825078764636",
+        "runs/F30/gt_03/attempt_1796084827730131217"
+      ]
+    },
+    "F31": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        3.8561076978221536,
+        3.804569540079683,
+        3.8166565126739442
+      ],
+      "gt_qps": [
+        12966.442827371995,
+        13142.091233520416,
+        13100.471534172739
+      ],
+      "gt_cv": 0.007045012110003221,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 36,
+        "instructions": 36,
+        "cache-references": 36,
+        "cache-misses": 36,
+        "branches": 36,
+        "branch-misses": 36
+      },
+      "paths": [
+        "runs/F31/dry_01/attempt_1796084871754146674",
+        "runs/F31/gt_01/attempt_1796084856355330289",
+        "runs/F31/gt_02/attempt_1796084861596397982",
+        "runs/F31/gt_03/attempt_1796084866648296135"
+      ]
+    },
+    "F32": {
+      "ground_truth_complete": 3,
+      "dry_run_complete": 1,
+      "complete": true,
+      "gt_runtime_s": [
+        14.610215593129396,
+        15.061958441045135,
+        14.044057164806873
+      ],
+      "gt_qps": [
+        3422.262983135787,
+        3319.62142876093,
+        3560.2247565109205
+      ],
+      "gt_cv": 0.0349998998045427,
+      "quality_status": "accepted",
+      "dry_pmu_coverage": {
+        "cycles": 140,
+        "instructions": 140,
+        "cache-references": 140,
+        "cache-misses": 140,
+        "branches": 140,
+        "branch-misses": 140
+      },
+      "paths": [
+        "runs/F32/dry_01/attempt_1796084945652345156",
+        "runs/F32/gt_01/attempt_1796084897785865103",
+        "runs/F32/gt_02/attempt_1796084913767740933",
+        "runs/F32/gt_03/attempt_1796084930233631606"
+      ]
+    }
+  },
+  "F01_asset": {
+    "protocol_version": "pre6g-faiss-native-clean-v1",
+    "asset_configuration": {
+      "asset_id": "A03",
+      "index_type": "HNSWFlat",
+      "distribution": "C",
+      "n": "1000000",
+      "dimension": "384",
+      "m": "32",
+      "ef_construction": "100"
+    },
+    "dataset": {
+      "protocol_version": "pre6g-faiss-native-clean-v1",
+      "group": "C_N1000000_d384",
+      "distribution": "C",
+      "n": 1000000,
+      "d": 384,
+      "database_seed": 20261130,
+      "query_seed": 20261201,
+      "warmup_seed": 20261202,
+      "reference_runtime_s": 2.520919849164784,
+      "preparation_runtime_s": 6.7707550949417055,
+      "files": {
+        "database.npy": {
+          "path": "assets/datasets/C_N1000000_d384/database.npy",
+          "bytes": 1536000128,
+          "sha256": "30e558377aad59abe88047b087ecf7cb66601bb23a9d6684544d6fb0c3f98ea0"
+        },
+        "queries.npy": {
+          "path": "assets/datasets/C_N1000000_d384/queries.npy",
+          "bytes": 153600128,
+          "sha256": "92c180b35d8df24678d7da8cfdd6997e8d71caa1750a38b11fd5bd1dbcd9014f"
+        },
+        "warmup.npy": {
+          "path": "assets/datasets/C_N1000000_d384/warmup.npy",
+          "bytes": 393344,
+          "sha256": "81605542b07a5d9ad6d68456d4b785f4f3c5e0f2e3e6b661a9fe50ff0b521813"
+        },
+        "reference.npz": {
+          "path": "assets/datasets/C_N1000000_d384/reference.npz",
+          "bytes": 154110,
+          "sha256": "f912fa76c1fae98cc75b74b858e4aa263049bcd10f15a10f9fecc2df681ec6b9"
+        }
+      },
+      "query_pool_size": 100000,
+      "reference_top_k": 50,
+      "recall_queries": 256,
+      "sift_source": null
+    },
+    "build_threads": 8,
+    "build_runtime_s": 95.00712341885082,
+    "output_serialization_s": 0.349567465018481,
+    "peak_rss_bytes": 3413573632,
+    "peak_memory_scope": "asset_preparation_process_including_dataset_and_reference",
+    "faiss_version": "1.13.2",
+    "faiss_compile_options": "OPTIMIZE AVX512 ",
+    "thread_environment": {
+      "OMP_NUM_THREADS": "8",
+      "OMP_DYNAMIC": "FALSE",
+      "OMP_MAX_ACTIVE_LEVELS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "<PROJECT_ROOT>/.venv/pre6g-faiss-3090/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so",
+        "version": "0.3.29",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "<PROJECT_ROOT>/.venv/pre6g-faiss-3090/lib/python3.12/site-packages/faiss_cpu.libs/libopenblas-r0-11edc3fa.3.15.so",
+        "version": "0.3.15",
+        "threading_layer": "disabled",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 8,
+        "prefix": "libgomp",
+        "filepath": "<PROJECT_ROOT>/.venv/pre6g-faiss-3090/lib/python3.12/site-packages/faiss_cpu.libs/libgomp-e985bcbb.so.1.0.0",
+        "version": null
+      }
+    ],
+    "index": {
+      "path": "assets/A03/index.faiss",
+      "bytes": 1808129506,
+      "sha256": "5df36f33882485256b499228d65dbf7dbe8f6b98de6f5ff14a8bdb924d9be892"
+    },
+    "ntotal": 1000000,
+    "training_subset": null,
+    "nlist": null
+  },
+  "raw_data_storage_bytes": 28998685464,
+  "warnings": [
+    "cooperative_boundary; marker-free deployment not implemented",
+    "System-wide PMU includes ordinary host services; socket-wide IMC is not target-process traffic",
+    "PSS sampled only before/after search; peak is a lower bound",
+    "Exclusive cgroup memory peak unavailable; shared cgroup data retained as audit",
+    "Parallel HNSW build may be nondeterministic despite fixed input seeds; serialized index SHA256 fixes actual asset",
+    "Extended core events are capability-tested but excluded from production to limit multiplexing",
+    "No model training, loaded environment or Kubernetes changes performed"
+  ],
+  "pmu_backend": "perf_stat_interval",
+  "resume_command": "cd <PROJECT_ROOT> && bash scripts/run_collection.sh",
+  "packaging_command": ".venv/pre6g-faiss-3090/bin/python scripts/package.py",
+  "scp_command": "scp exports/faiss_native_clean_*.tar exports/faiss_native_clean_*.tar.sha256 USER@DESTINATION:/DESTINATION/"
+}

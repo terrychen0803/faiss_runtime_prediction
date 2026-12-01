@@ -1,0 +1,6 @@
+from common import *
+no_root()
+p={'protocol_version':VERSION,'mode':'native_clean','distance':'squared_L2','dtype':'float32','database_seed':20261130,'query_seed':20261201,'build_threads':8,'ground_truth_repeats':3,'dry_run_repeats':1,'maximum_observation_s':20,'warmup_queries':256,'recall_queries':256,'exact_reference_top_k':50,'pmu_interval_ms':100,'prefix_s':[.5,1,2,5,10,20],'boundary':'cooperative_boundary','runtime_label':'wall clock of formal batch search loop including API calls and in-memory output accumulation; excludes loading, warmup, recall and file serialization','hardware_feature_policy':'only observed PMU and OS records entirely within each prefix; no query progress or internal configuration','asset_manifest_sha256':sha(ROOT/'configs/assets.csv'),'configuration_manifest_sha256':sha(ROOT/'configs/search.csv'),'query_pool':'100000 shared fixed queries for C/G; original 10000 SIFT test queries; warmup uses independent RNG or SIFT learn vectors','native_clean_policy':{'max_host_cpu_fraction_before_cell':.15,'max_external_process_cpu_percent':35,'reserve_bytes':'max(12 GiB, 20% physical RAM)'},'scope_policy':'system-wide CPU and socket IMC counters include background services; never attributed to target process'}
+path=ROOT/'PROTOCOL.json'
+if path.exists() and read(path)!=p: raise RuntimeError('Refusing protocol overwrite')
+dump(path,p)

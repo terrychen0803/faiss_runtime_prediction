@@ -1,0 +1,374 @@
+{
+  "policy": "Original source and dataset remain local. Public redactions are separate copies, never original byte identities. SHA256 refers to bytes, not redacted semantic content.",
+  "files": [
+    {
+      "original_path": "scripts/assets.py",
+      "original_sha256": "bd362f10c5c40383e5a8afb24e91430f141816fa3ada1e2b37472b1932487956",
+      "original_bytes": 7134,
+      "public_path": "provenance/rtx3090_collection/scripts/assets.py",
+      "public_sha256": "bd362f10c5c40383e5a8afb24e91430f141816fa3ada1e2b37472b1932487956",
+      "public_bytes": 7134,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/bootstrap.sh",
+      "original_sha256": "5b0ccc7642fec487994a760f40211142dd92ac5da6bdec7e63fa9fd3f8dfd14f",
+      "original_bytes": 280,
+      "public_path": "provenance/rtx3090_collection/scripts/bootstrap.sh",
+      "public_sha256": "28a7ffe044bc6d8c75f7b00635454f596c84d6ad48a0255903c4ba8e8e5ed7b0",
+      "public_bytes": 284,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "scripts/check_pmu.sh",
+      "original_sha256": "27fd0f66cc0a3f86c86b4477d71d9b1580cdc1662adc4f8a7b5cfa068be9a661",
+      "original_bytes": 342,
+      "public_path": "provenance/rtx3090_collection/scripts/check_pmu.sh",
+      "public_sha256": "f061a7b08e18870deb059a0136b7148f27301d0ea34507d484434f7749020ae5",
+      "public_bytes": 346,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "scripts/collector.py",
+      "original_sha256": "923ca1f426a7a523ff25930c021e660e4718e74bfc6649ec723c8db562d2fd6b",
+      "original_bytes": 13968,
+      "public_path": "provenance/rtx3090_collection/scripts/collector.py",
+      "public_sha256": "923ca1f426a7a523ff25930c021e660e4718e74bfc6649ec723c8db562d2fd6b",
+      "public_bytes": 13968,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/common.py",
+      "original_sha256": "f551a93f850007df3a08dfb7875b75a081abbcce8e3b4a2c79a414d1d97d3290",
+      "original_bytes": 1616,
+      "public_path": "provenance/rtx3090_collection/scripts/common.py",
+      "public_sha256": "22909b81c1368a06453e6c41a8165e95ad160d3b0ddce1e0d91353e0a0ce9b25",
+      "public_bytes": 1620,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "scripts/discover_pmu.py",
+      "original_sha256": "6512f2d149beb32206c250206c14ade696bb66b81e0e89650ea7015be647bfe1",
+      "original_bytes": 6066,
+      "public_path": "provenance/rtx3090_collection/scripts/discover_pmu.py",
+      "public_sha256": "6512f2d149beb32206c250206c14ade696bb66b81e0e89650ea7015be647bfe1",
+      "public_bytes": 6066,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/init_protocol.py",
+      "original_sha256": "15b18ec7d2993a07457586879f135251726c9b208316dd9e4064b4f7e6be220a",
+      "original_bytes": 1368,
+      "public_path": "provenance/rtx3090_collection/scripts/init_protocol.py",
+      "public_sha256": "15b18ec7d2993a07457586879f135251726c9b208316dd9e4064b4f7e6be220a",
+      "public_bytes": 1368,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/nsys_backend.py",
+      "original_sha256": "74bea9abc776fa4dc65d7a7ab6ae8a68822013a51d2346e08a0441761fb749b1",
+      "original_bytes": 4273,
+      "public_path": "provenance/rtx3090_collection/scripts/nsys_backend.py",
+      "public_sha256": "74bea9abc776fa4dc65d7a7ab6ae8a68822013a51d2346e08a0441761fb749b1",
+      "public_bytes": 4273,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/package.py",
+      "original_sha256": "f8705d3b36d65b69f18115d19f85ae40b8c130d63043409e7cf5673dc1872003",
+      "original_bytes": 1543,
+      "public_path": "provenance/rtx3090_collection/scripts/package.py",
+      "public_sha256": "f8705d3b36d65b69f18115d19f85ae40b8c130d63043409e7cf5673dc1872003",
+      "public_bytes": 1543,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/pmu.py",
+      "original_sha256": "0b71941d144edfa69832f99f018412f3630d593deb7d78d90fa5915acaac7a28",
+      "original_bytes": 3905,
+      "public_path": "provenance/rtx3090_collection/scripts/pmu.py",
+      "public_sha256": "0b71941d144edfa69832f99f018412f3630d593deb7d78d90fa5915acaac7a28",
+      "public_bytes": 3905,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/run_collection.sh",
+      "original_sha256": "ea4a079a8f832c057fbbea9f3fcbb72cf6bb21a66aba806395614f793fd7256b",
+      "original_bytes": 554,
+      "public_path": "provenance/rtx3090_collection/scripts/run_collection.sh",
+      "public_sha256": "286894c26551f7f0044a15fd1c94a20b3d22055d9b3bc0fa44d78a86aca7bc82",
+      "public_bytes": 558,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "scripts/summarize.py",
+      "original_sha256": "b1e03704cdda8bd47236f9ad8bda827fd9da22752ce4ac185623ab81fe14d1f2",
+      "original_bytes": 6108,
+      "public_path": "provenance/rtx3090_collection/scripts/summarize.py",
+      "public_sha256": "b8fa10b2d05f961a06587800f4b6a44855ba4972804f53aaae92618579090180",
+      "public_bytes": 6080,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "scripts/telemetry.py",
+      "original_sha256": "4c26ab267d7ad84034d108910473817cd2c5256467030837cd2d4d6b0c356c9b",
+      "original_bytes": 4397,
+      "public_path": "provenance/rtx3090_collection/scripts/telemetry.py",
+      "public_sha256": "4c26ab267d7ad84034d108910473817cd2c5256467030837cd2d4d6b0c356c9b",
+      "public_bytes": 4397,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/verify_contract.py",
+      "original_sha256": "176a5f0412347abacf82cee0b6c613cc0329c1772d339c7c8fd50a1ded090f06",
+      "original_bytes": 2746,
+      "public_path": "provenance/rtx3090_collection/scripts/verify_contract.py",
+      "public_sha256": "176a5f0412347abacf82cee0b6c613cc0329c1772d339c7c8fd50a1ded090f06",
+      "public_bytes": 2746,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "scripts/worker.py",
+      "original_sha256": "15f91955ae23362dbf9ff7672879fd13e3decb46bfbae932fd9978343592b51e",
+      "original_bytes": 5568,
+      "public_path": "provenance/rtx3090_collection/scripts/worker.py",
+      "public_sha256": "15f91955ae23362dbf9ff7672879fd13e3decb46bfbae932fd9978343592b51e",
+      "public_bytes": 5568,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "README.md",
+      "original_sha256": "18853f52087be264492f7f2e1fd0ed43c8b7538179bdddd31eddd749904a6abd",
+      "original_bytes": 11912,
+      "public_path": "provenance/rtx3090_collection/README.collection_snapshot.md",
+      "public_sha256": "e773a1b4c22028eb65593644f5a03d9f7287a7c61534cd2b3a60b975e5d2e997",
+      "public_bytes": 11864,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "ASSETS.json",
+      "original_sha256": "03f139496b06c2e3f1bc74e587c105f1a8bc39243d9f3758a0b3b7ddc6aa22c6",
+      "original_bytes": 42734,
+      "public_path": "manifests/RTX3090/ASSETS.json",
+      "public_sha256": "c27343ee2906c209110f7edbb1f35e58c2f31790d9a9216c9fe9956de880712d",
+      "public_bytes": 41810,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "PMU_CAPABILITIES.json",
+      "original_sha256": "2b5ec46de9be6c77448a7d0d8cf5f93a48c50b88ff3939f7a098d8b84f3426da",
+      "original_bytes": 3790,
+      "public_path": "manifests/RTX3090/PMU_CAPABILITIES.json",
+      "public_sha256": "7753477466a6dda8dcd92bb4803dab66cad9873117209937cd8340a65bdfca06",
+      "public_bytes": 3762,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "environment_runtime.json",
+      "original_sha256": "6e4452281a51d7b0671f33f278439975fe45ecc08331a43d42d8af725dbb4123",
+      "original_bytes": 2137,
+      "public_path": "manifests/RTX3090/environment_runtime.json",
+      "public_sha256": "7c8bb48b1818009911a9b930145465eb89a3203ce3d7138cb01f39679804c635",
+      "public_bytes": 2025,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "features/device.json",
+      "original_sha256": "068918d2675d9ccb76d7639e8246cdc7e42bb60a77cb8558a3784ccc5b77dbe6",
+      "original_bytes": 437,
+      "public_path": "manifests/RTX3090/features/device.json",
+      "public_sha256": "068918d2675d9ccb76d7639e8246cdc7e42bb60a77cb8558a3784ccc5b77dbe6",
+      "public_bytes": 437,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/FINAL_ACCEPTANCE.json",
+      "original_sha256": "f367e29433bd8e449fb12b5b8ff273b6dc9c04f60afc5bb58510a3af0940abd4",
+      "original_bytes": 17340,
+      "public_path": "results/RTX3090_native_clean/FINAL_ACCEPTANCE.json",
+      "public_sha256": "f27e0a5b3366bf362832785f3b38775db2831905e857154a3574c9af81ea27f5",
+      "public_bytes": 17256,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "analysis/final_acceptance/RESEARCH_SUMMARY.md",
+      "original_sha256": "f4191a646c916a1850d7396c16bec783626fe0108c7b3a7f7595be4e46f8ab69",
+      "original_bytes": 16541,
+      "public_path": "results/RTX3090_native_clean/RESEARCH_SUMMARY.md",
+      "public_sha256": "45d62370f27017f9bab2031214295f9e1cbcd7bcd11f52af4d927572d8e69b3c",
+      "public_bytes": 16401,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "analysis/final_acceptance/configuration_summary.csv",
+      "original_sha256": "6a8c7dee092c8b5349a61241f2d9b1d6d02ba2ba7c2aa242201261070edca3c1",
+      "original_bytes": 14954,
+      "public_path": "results/RTX3090_native_clean/configuration_summary.csv",
+      "public_sha256": "6a8c7dee092c8b5349a61241f2d9b1d6d02ba2ba7c2aa242201261070edca3c1",
+      "public_bytes": 14954,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/hardware_feature_summary.csv",
+      "original_sha256": "303acd82e959d68666be2c969656e5a744fb9cce6107259b7780c617406ea80f",
+      "original_bytes": 92853,
+      "public_path": "results/RTX3090_native_clean/hardware_feature_summary.csv",
+      "public_sha256": "303acd82e959d68666be2c969656e5a744fb9cce6107259b7780c617406ea80f",
+      "public_bytes": 92853,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/observation_window_coverage.csv",
+      "original_sha256": "f1043f7781cbdc7a1b48a98c0d982c77bcf4e21283adbb3f59eaaaeb8c986649",
+      "original_bytes": 168275,
+      "public_path": "results/RTX3090_native_clean/observation_window_coverage.csv",
+      "public_sha256": "f1043f7781cbdc7a1b48a98c0d982c77bcf4e21283adbb3f59eaaaeb8c986649",
+      "public_bytes": 168275,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/pmu_counter_quality.csv",
+      "original_sha256": "ce36f95386bf6d758b62cdbb4336b4fcbba63f5fc645dc94d82c41127b729698",
+      "original_bytes": 46984,
+      "public_path": "results/RTX3090_native_clean/pmu_counter_quality.csv",
+      "public_sha256": "ce36f95386bf6d758b62cdbb4336b4fcbba63f5fc645dc94d82c41127b729698",
+      "public_bytes": 46984,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/research_comparisons.csv",
+      "original_sha256": "a13649139959815a94a7dd0c13070185c42ca707140e8865c70d447310d04107",
+      "original_bytes": 5454,
+      "public_path": "results/RTX3090_native_clean/research_comparisons.csv",
+      "public_sha256": "a13649139959815a94a7dd0c13070185c42ca707140e8865c70d447310d04107",
+      "public_bytes": 5454,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/source_inventory_sha256.json",
+      "original_sha256": "152329f7a60277740803297455dd81161bfef337d5973034f60775e1b7fc449e",
+      "original_bytes": 385889,
+      "public_path": "results/RTX3090_native_clean/source_inventory_sha256.json",
+      "public_sha256": "152329f7a60277740803297455dd81161bfef337d5973034f60775e1b7fc449e",
+      "public_bytes": 385889,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/asset_verification.json",
+      "original_sha256": "041c4c0964fe1012ee3c94bc8ce5545c48c291c5558c26d38b9f9125e50126fa",
+      "original_bytes": 17281,
+      "public_path": "results/RTX3090_native_clean/asset_verification.json",
+      "public_sha256": "041c4c0964fe1012ee3c94bc8ce5545c48c291c5558c26d38b9f9125e50126fa",
+      "public_bytes": 17281,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/cell_verification.json",
+      "original_sha256": "88f14a67c9dc2edda977f9e87b92ac2bd014b429ddc5a120470a80bf1b890ba6",
+      "original_bytes": 58759,
+      "public_path": "results/RTX3090_native_clean/cell_verification.json",
+      "public_sha256": "88f14a67c9dc2edda977f9e87b92ac2bd014b429ddc5a120470a80bf1b890ba6",
+      "public_bytes": 58759,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "analysis/final_acceptance/archive_verification.json",
+      "original_sha256": "0b6c18bf7609fe4b08e4f080e04a3ad25e8490fa789f6d4f46b693e185729022",
+      "original_bytes": 450,
+      "public_path": "results/RTX3090_native_clean/archive_verification.json",
+      "public_sha256": "8ba6a68e7b9a2ae356fcf1b1c66783b7959a7087029f261b3a0e8f24f3848b86",
+      "public_bytes": 422,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "analysis/final_acceptance/profiling_commands.json",
+      "original_sha256": "624302b42fed42a124da8f47ddec07e1fba5cf9560cdef3bddfdc6e7499aebdf",
+      "original_bytes": 42723,
+      "public_path": "results/RTX3090_native_clean/profiling_commands.json",
+      "public_sha256": "6094ed2f5e620be0918b3f82c0d8ee8de786b85a9ad02e2ed8700335284fdce4",
+      "public_bytes": 37347,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "analysis/final_acceptance/review_archive_receipt.json",
+      "original_sha256": "454a916f619bf78d7fa4157ce4434491a3fcc98d9bd3682272fb6e7706866e7f",
+      "original_bytes": 460,
+      "public_path": "results/RTX3090_native_clean/review_archive_receipt.json",
+      "public_sha256": "62d8bfcd359eb77adc63a8d22616ad4496a9f234de48ac6d64d9ce64cc8e5d4d",
+      "public_bytes": 404,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "analysis/final_acceptance/review_archive_manifest.json",
+      "original_sha256": "3ba26b9a368a4283ef663a7a2c075b07f674cf58229ea6e490dd23b246473007",
+      "original_bytes": 166170,
+      "public_path": "results/RTX3090_native_clean/review_archive_manifest.json",
+      "public_sha256": "3ba26b9a368a4283ef663a7a2c075b07f674cf58229ea6e490dd23b246473007",
+      "public_bytes": 166170,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "COLLECTION_SUMMARY.json",
+      "original_sha256": "2f9beb1dba4f735c3fd3e6064520a60f9fada18a8ebc554d4b37fe442ff9b446",
+      "original_bytes": 32667,
+      "public_path": "results/RTX3090_native_clean/COLLECTION_SUMMARY.json",
+      "public_sha256": "f1fe3615f6154eaabb3e6067f58d2ee3f449ccdc630d91c5066316c3e77258f4",
+      "public_bytes": 32555,
+      "transformation": "identity strings and local paths redacted"
+    },
+    {
+      "original_path": "analysis/final_acceptance/run_acceptance.py",
+      "original_sha256": "f78564204e296086f494cfb9e9c96224f2f4c2f04c515370c8992eb91693ecfe",
+      "original_bytes": 61710,
+      "public_path": "provenance/rtx3090_collection/analysis/final_acceptance/run_acceptance.py",
+      "public_sha256": "f78564204e296086f494cfb9e9c96224f2f4c2f04c515370c8992eb91693ecfe",
+      "public_bytes": 61710,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "PROTOCOL.json",
+      "original_sha256": "8162f05f30ef1d5e16afe81f8b785baa70095bf7f43bdefac4d1dfc6e63e7c5a",
+      "original_bytes": 1453,
+      "public_path": "PROTOCOL.json",
+      "public_sha256": "8162f05f30ef1d5e16afe81f8b785baa70095bf7f43bdefac4d1dfc6e63e7c5a",
+      "public_bytes": 1453,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "configs/assets.csv",
+      "original_sha256": "eb1bd05d874f1b6f012c30c21aca8e294ec24beed2943b97a5042e82bc8fd7df",
+      "original_bytes": 423,
+      "public_path": "configs/assets.csv",
+      "public_sha256": "eb1bd05d874f1b6f012c30c21aca8e294ec24beed2943b97a5042e82bc8fd7df",
+      "public_bytes": 423,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "configs/search.csv",
+      "original_sha256": "8b17ab40a0be96e117ebd460445698c67db25834ca526c679944c642d275d0d1",
+      "original_bytes": 975,
+      "public_path": "configs/search.csv",
+      "public_sha256": "8b17ab40a0be96e117ebd460445698c67db25834ca526c679944c642d275d0d1",
+      "public_bytes": 975,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "environment.lock",
+      "original_sha256": "e68c8a971de848d0c5f7a9efb0dd1876b26fa2e27b690c8ffd8fb79af51091b4",
+      "original_bytes": 82,
+      "public_path": "environment.lock",
+      "public_sha256": "e68c8a971de848d0c5f7a9efb0dd1876b26fa2e27b690c8ffd8fb79af51091b4",
+      "public_bytes": 82,
+      "transformation": "byte-identical"
+    },
+    {
+      "original_path": "features/schema.json",
+      "original_sha256": "f8b359d4123afd5a60650f8f84767fdd942472c88d66ed027c84d25d530ccbb2",
+      "original_bytes": 1016,
+      "public_path": "features/schema.json",
+      "public_sha256": "f8b359d4123afd5a60650f8f84767fdd942472c88d66ed027c84d25d530ccbb2",
+      "public_bytes": 1016,
+      "transformation": "byte-identical"
+    }
+  ]
+}
